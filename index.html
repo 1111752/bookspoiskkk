@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookspoisk</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container"> 
+            <nav class="header__nav">
+                <img class="foto" src="images/bookspoisk.svg" alt="">
+                <ul class="header__list">
+                    <li class="header__list-item">
+                        <a class="header__list-link active" href="/">Главная</a>
+                    </li>
+                    <li class="geader__list-item">
+                        <a class="header__list-link" href="profile.html">Профиль</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="/">Настройки</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="search-box">
+                    <input 
+                    type="text"
+                    id="searchInput"
+                    class="search-input"
+                    placeholder="Поиск...">
+                </div>
+                <ul class="books-list" id="booksList">
+                    <li class="book-item">
+                        <img class="oblo" src="images/MIM.jpg" alt="Мастер и Маргарита">
+                        <h3 class="book-title">
+                            <a href="index1.html" class="book-title-link"> Мастер и Маргарита — Михаил Булгаков </a>
+                        </h3>
+                    </li>
+                    <li class="book-item">
+                        <img class="oblo" src="images/GP.png" alt="Гарри Поттер">
+                        <h3 class="book-title">Гарри Поттер и тайная комната — Джоан Роулинг</h3>
+                    </li>
+
+                    <li class="book-item">
+                        <img class="oblo" src="images/PIN.jpg" alt="Преступление и наказание">
+                        <h3 class="book-title">Преступление и наказание — Фёдор Достоевский</h3>
+                    </li>
+
+                    <li class="book-item">
+                        <img class="oblo" src="images/MD.jpg" alt="Мёртвые души">
+                        <h3 class="book-title">Мёртвые души — Николай Гоголь</h3>
+                    </li>
+
+                    <li class="book-item">
+                        <img class="oblo" src="images/RNS.jpg" alt="Русские народные сказки">
+                        <h3 class="book-title">Русские народные сказки</h3>
+                    </li>
+
+                    <li class="book-item">
+                        <img class="oblo" src="images/RIG.jpg" alt="Ромео и Джульетта">
+                        <h3 class="book-title">Ромео и Джульетта</h3>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
